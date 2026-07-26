@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-07-26T03:38:45Z",
+  "generated_at": "2026-07-26T04:00:01Z",
   "versions": [
     "1.21.1"
   ],
@@ -10,8 +10,8 @@
       "mc_version": "1.21.1",
       "mod_id": "abcmod",
       "locale": "zh_cn",
-      "sha256": "1c599485022dcb2716c36fef1db20a3b0b974e6e789f43fc4e5e1391f51193b4",
-      "size": 632,
+      "sha256": "9fafd08676719648ab0becf9c9809da1d380683b3a0ef5e26bf80c7d8a556858",
+      "size": 399,
       "entries_count": 5,
       "coverage": 1.0,
       "updated_at": "2026-07-26"
