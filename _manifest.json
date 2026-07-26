@@ -1,6 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-07-26T03:12:48Z",
-  "versions": [],
-  "files": []
+  "generated_at": "2026-07-26T03:31:43Z",
+  "versions": [
+    "1.21.1"
+  ],
+  "files": [
+    {
+      "path": "1.21.1/zh_cn/abcmod.json",
+      "mc_version": "1.21.1",
+      "mod_id": "abcmod",
+      "locale": "zh_cn",
+      "sha256": "afe676a33de090aa7fbe14765851e3c6da78190ea81c8e7120f03989d3e3a8fb",
+      "size": 647,
+      "entries_count": 5,
+      "coverage": 1.0,
+      "updated_at": "2026-07-26"
+    }
+  ]
 }

@@ -30,32 +30,38 @@ LOCALE_SHORT_TO_MC = {
 
 
 def main():
+    root_dir = Path('.').resolve()
+
     files_info = []
     versions = set()
 
-    for root, _, files in os.walk('.'):
-        if '.git' in root or '.github' in root:
-            continue
+    for root, dirs, files in os.walk('.'):
+        # 跳过 .git 和 .github 目录
+        dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
         for f in files:
             if not f.endswith('.json') or f == '_manifest.json':
                 continue
-            path = Path(root) / f
-            if path.name in ('README.md', 'CONTRIBUTING.md', 'DEPLOY.md'):
+            abs_path = Path(root) / f
+            # 用 os.path.relpath 计算相对路径，跨平台兼容
+            # （Windows 下 Path.relative_to 要求双方都是绝对或都是相对）
+            rel_path_str = os.path.relpath(str(abs_path), str(root_dir))
+            rel_path = Path(rel_path_str)
+            parts = rel_path.parts
+            # 期望路径：{mc_version}/{locale}/{mod_id}.json
+            if len(parts) < 3:
                 continue
-            parts = path.parts
-            if len(parts) < 3 or parts[0] != '.':
-                continue
-            mc_version = parts[1]
-            locale = parts[2]
-            mod_id = path.stem
+            mc_version = parts[0]
+            locale = parts[1]
+            mod_id = rel_path.stem
+            # MC 版本目录必须以数字开头
             if not mc_version[0].isdigit():
                 continue
             if locale not in LOCALE_SHORT_TO_MC:
                 continue
 
-            file_path = str(path).replace('\\', '/').lstrip('./')
+            file_path = str(rel_path).replace('\\', '/')
             try:
-                with open(path, 'rb') as fp:
+                with open(abs_path, 'rb') as fp:
                     content = fp.read()
                 sha256 = hashlib.sha256(content).hexdigest()
                 data = json.loads(content.decode('utf-8-sig'))
@@ -64,7 +70,7 @@ def main():
                 filled = sum(1 for v in entries.values() if v)
                 coverage = round(filled / total, 4) if total > 0 else 0.0
                 mtime = datetime.datetime.fromtimestamp(
-                    path.stat().st_mtime, tz=datetime.timezone.utc
+                    abs_path.stat().st_mtime, tz=datetime.timezone.utc
                 ).strftime('%Y-%m-%d')
                 files_info.append({
                     'path': file_path,
@@ -79,7 +85,7 @@ def main():
                 })
                 versions.add(mc_version)
             except Exception as e:
-                print(f"警告：跳过 {path} - {e}")
+                print(f"警告：跳过 {rel_path} - {e}")
 
     files_info.sort(key=lambda x: (x['mc_version'], x['locale'], x['mod_id']))
 

@@ -53,7 +53,10 @@ jobs:
                   if not f.endswith('.json') or f == '_manifest.json':
                       continue
                   abs_path = Path(root) / f
-                  rel_path = abs_path.relative_to(root_dir)
+                  # 用 os.path.relpath 计算相对路径，跨平台兼容
+                  # （Windows 下 Path.relative_to 要求双方都是绝对或都是相对）
+                  rel_path_str = os.path.relpath(str(abs_path), str(root_dir))
+                  rel_path = Path(rel_path_str)
                   parts = rel_path.parts
                   # 期望路径：{mc_version}/{locale}/{mod_id}.json
                   if len(parts) < 3:
