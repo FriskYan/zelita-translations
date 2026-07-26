@@ -1,0 +1,120 @@
+name: Validate PR
+
+on:
+  pull_request:
+    paths:
+      - '**/*.json'
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Download zelita-tools.jar
+        run: |
+          # 从 Zelita 引擎仓库的 Release 下载工具
+          # TODO: 替换为实际 Release URL
+          curl -L -o zelita-tools.jar \
+            "https://github.com/friskyan/zelita-build-1.21.1/releases/latest/download/zelita-tools.jar"
+          # 校验文件存在且非空
+          test -s zelita-tools.jar
+
+      - name: Run Validate
+        run: |
+          # 对所有变更的 JSON 文件运行 Validate
+          # 失败时 CI 报红，PR 阻止合并
+          java -jar zelita-tools.jar Validate --mc-dir . --strict
+
+      - name: Run Coverage report
+        if: always()
+        run: |
+          java -jar zelita-tools.jar Coverage --mc-dir . || true
+
+      - name: Comment PR with validation result
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const result = '${{ job.status }}' === 'success' ? '✅ 通过' : '❌ 失败';
+            const body = `## Zelita Validate 结果
+
+            ${result}
+
+            请查看上方 CI 日志确认详细信息：
+            - **Validate** 步骤：检查 JSON 格式、字段一致性
+            - **Coverage** 步骤：报告翻译覆盖率
+
+            如校验失败，请按 [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) 修正后重新推送。`;
+
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: body
+            });
+
+      - name: Check file naming conventions
+        run: |
+          # 额外校验：文件名 = mod_id；目录 = locale
+          python3 << 'EOF'
+          import json
+          import os
+          import sys
+          from pathlib import Path
+
+          errors = []
+          for root, _, files in os.walk('.'):
+              if '.git' in root or '.github' in root:
+                  continue
+              for f in files:
+                  if not f.endswith('.json') or f == '_manifest.json':
+                      continue
+                  path = Path(root) / f
+                  if path.name in ('README.md', 'CONTRIBUTING.md', 'DEPLOY.md'):
+                      continue
+                  # 期望路径：./{mc_version}/{locale}/{mod_id}.json
+                  parts = path.parts
+                  if len(parts) < 3 or parts[0] != '.':
+                      errors.append(f"文件路径不规范: {path}（期望 ./{{mc_version}}/{{locale}}/{{mod_id}}.json）")
+                      continue
+                  mc_version = parts[1]
+                  locale = parts[2]
+                  mod_id = path.stem
+                  # MC 版本目录格式
+                  if not mc_version[0].isdigit():
+                      errors.append(f"MC 版本目录格式异常: {mc_version}")
+                  # locale 目录格式
+                  if not locale.startswith('zh_'):
+                      errors.append(f"locale 目录格式异常: {locale}（只支持 zh_cn/zh_tw/zh_hk）")
+                  # 加载 JSON 校验 mod_id 和 locale 字段
+                  try:
+                      with open(path, 'r', encoding='utf-8-sig') as fp:
+                          data = json.load(fp)
+                      if data.get('mod_id') != mod_id:
+                          errors.append(f"{path}: mod_id 字段 ({data.get('mod_id')}) 与文件名 ({mod_id}) 不一致")
+                      if data.get('locale') != locale:
+                          errors.append(f"{path}: locale 字段 ({data.get('locale')}) 与目录 ({locale}) 不一致")
+                      if data.get('version') != 1:
+                          errors.append(f"{path}: version 字段必须为 1，实际为 {data.get('version')}")
+                  except Exception as e:
+                      errors.append(f"{path}: JSON 解析失败 - {e}")
+
+          if errors:
+              print("❌ 文件命名规范检查失败：")
+              for e in errors:
+                  print(f"  - {e}")
+              sys.exit(1)
+          else:
+              print("✅ 文件命名规范检查通过")
+          EOF
