@@ -35,8 +35,6 @@ zelita-translations/
     "mod_id": "abcmod",
     "locale": "zh_cn",
     "official_status": "none",
-    "official_url": "https://github.com/xxx/abcmod",
-    "official_note": "截至 2026-07-26 人工确认，模组 jar 内无 zh_cn.json",
     "entries": {
         "item.abcmod.item_a": "A 示例物品",
         "block.abcmod.block_a": "A 示例方块",
@@ -53,9 +51,11 @@ zelita-translations/
 | `mod_id` | 是 | 目标模组 id，必须与文件名一致 |
 | `locale` | 是 | 必须与所在目录对应（`zh_cn/` 下必须是 `zh_cn`） |
 | `entries` | 是 | 翻译键 → 译文 |
-| `official_status` | 否 | `none` / `partial` / `full`，缺省 `none` |
-| `official_url` | 否 | 模组仓库 / 主页 |
-| `official_note` | 否 | 审查备注 |
+| `official_status` | 否 | `none` / `partial` / `full`，缺省 `none`；仅用于覆盖率统计 |
+
+> **关于 `official_url` / `official_note`**：早期格式中曾包含这两个字段，现已废弃。
+> 引擎读取旧文件时会忽略它们（向后兼容），但新生成的文件不再包含。
+> 模组上游信息应记录在 PR 描述里，不混入翻译文件。
 
 详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 

@@ -1,15 +1,13 @@
-﻿{
-    "version":  1,
-    "mod_id":  "abcmod",
-    "locale":  "zh_cn",
-    "official_status":  "none",
-    "official_url":  "https://github.com/example/abcmod",
-    "official_note":  "截至 2026-07-26 人工确认，模组 jar 内无 zh_cn.json。",
-    "entries":  {
-                    "item.abcmod.item_a":  "A 示例物品",
-                    "item.abcmod.item_b":  "B 示例物品",
-                    "block.abcmod.block_a":  "A 示例方块",
-                    "itemGroup.abcmod.main":  "ABC 模组",
-                    "tooltip.abcmod.item_a.desc":  "这是一个示例物品的描述文本。"
-                }
+{
+    "version": 1,
+    "mod_id": "abcmod",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "item.abcmod.item_a": "A 示例物品",
+        "item.abcmod.item_b": "B 示例物品",
+        "block.abcmod.block_a": "A 示例方块",
+        "itemGroup.abcmod.main": "ABC 模组",
+        "tooltip.abcmod.item_a.desc": "这是一个示例物品的描述文本。"
+    }
 }

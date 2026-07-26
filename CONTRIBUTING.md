@@ -126,9 +126,9 @@ CI 会自动校验你的 PR，通过后即可合并。
 
 | 字段 | 何时填写 |
 |------|---------|
-| `official_status` | 人工确认模组自带翻译状态后填写 |
-| `official_url` | 模组仓库地址 |
-| `official_note` | 审查备注，如"模组 jar 内无 zh_cn.json" |
+| `official_status` | 人工确认模组自带翻译状态后填写（`none`/`partial`/`full`），仅用于覆盖率统计 |
+
+> `official_url` / `official_note` 字段已废弃。模组上游信息请写在 PR 描述里。
 
 ## 同步模组版本更新
 
