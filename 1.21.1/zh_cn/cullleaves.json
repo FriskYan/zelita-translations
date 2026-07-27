@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "mod_id": "cullleaves",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "cullleaves.midnightconfig.title": "树叶剔除配置",
+        "cullleaves.midnightconfig.enabled.tooltip": "启用树叶剔除，带来不错的性能提升",
+        "cullleaves.midnightconfig.enabled": "启用树叶剔除",
+        "cullleaves.midnightconfig.cullRoots.tooltip": "启用红树根剔除",
+        "cullleaves.midnightconfig.cullRoots": "启用红树根剔除"
+    }
+}

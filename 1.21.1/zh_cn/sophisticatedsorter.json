@@ -1,0 +1,11 @@
+{
+    "version": 1,
+    "mod_id": "sophisticatedsorter",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "key.categories.sophisticatedsorter": "精致分拣器",
+        "key.sophisticatedsorter.sort": "整理容器",
+        "key.sophisticatedsorter.disable": "禁用当前容器的按钮"
+    }
+}

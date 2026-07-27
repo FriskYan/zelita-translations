@@ -1,0 +1,23 @@
+{
+    "version": 1,
+    "mod_id": "waterdripsound",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "key.waterdripsound.category": "通用",
+        "config.waterdripsound.general": "水滴声音配置",
+        "config.waterdripsound.enable": "启用水滴声音",
+        "config.waterdripsound.volume": "水滴音量",
+        "config.waterdripsound.dripChance": "水滴概率",
+        "tooltip.config.waterdripsound.dripChance": "方块随机动画时生成水滴粒子的概率\n十分之一 = 原版，数值越高越罕见",
+        "config.waterdripsound.blockAnimateRangeMultiplier": "方块粒子范围倍数",
+        "tooltip.config.waterdripsound.blockAnimateRangeMultiplier": "调整方块粒子效果的最大范围倍数\n（水滴、烟雾、落叶、萤火虫、气泡柱等）\n也会影响部分方块的环境音效（火、熔岩、传送门等）\n1.0 = 原版，数值越高粒子可在更远处生成",
+        "config.waterdripsound.blockAnimateCountMultiplier": "方块粒子数量倍数",
+        "tooltip.config.waterdripsound.blockAnimateCountMultiplier": "调整每 tick 更新粒子效果的方块数量倍数\n数值越高对性能的影响越明显！\n1.0 = 原版，数值越高生成粒子的方块越多\n要保持与原版相同的密度，此值应为范围值的平方\n（例如 2.0 范围 -> 4.0 数量，3.0 范围 -> 9.0 数量等）",
+        "config.waterdripsound.blockAnimateNotSupported": "§e由于模组冲突，方块粒子选项已禁用：",
+        "config.waterdripsound.blockAnimateNotSupported.effective": "§e模组 \"Effective\" 已包含此功能",
+        "config.waterdripsound.useDripstoneSounds": "使用钟乳石声音",
+        "tooltip.config.waterdripsound.useDripstoneSounds": "启用后，将使用 1.17 中加入的\n钟乳石水/熔岩滴落声音。\n否则使用旧版本模组\n提供的声音。",
+        "config.waterdripsound.soundCategory": "水滴声音类别"
+    }
+}

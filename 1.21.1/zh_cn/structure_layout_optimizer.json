@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "mod_id": "structure_layout_optimizer",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "config.structure_layout_optimizer.title": "结构布局优化器",
+        "config.structure_layout_optimizer.desc": "尝试优化拼图结构生成",
+        "config.structure_layout_optimizer.link.bug_report": "报告漏洞",
+        "config.structure_layout_optimizer.link.license": "许可证",
+        "config.structure_layout_optimizer.deduplicate_shuffled_template_pool_element_list": "对洗牌后的模板池元素列表去重",
+        "config.structure_layout_optimizer.deduplicate_shuffled_template_pool_element_list.desc": "是否使用替代策略，使结构布局的生成速度比本模组对模板池权重的默认优化更快。此替代策略通过修改结构从模板池中收集的方块列表，使其不再包含重复条目来实现。\n这不会破坏结构生成，但会使结构布局与此配置关闭时有所不同（破坏原版种子一致性）。在许多结构模组于其模板池中使用极高权重值的大型整合包中，这种速度上的代价可能是值得的。\n\n优点：从高权重模板池结构中获得更多性能提升。\n缺点：在结构布局上失去与原版种子的一致性。（结构布局不会被破坏，只是有所不同）"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "mod_id": "coolrain",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "sounds.coolrain.rain_sounds_metal": "雨落金属",
+        "sounds.coolrain.rain_sounds_lava": "雨水激荡熔岩",
+        "sounds.coolrain.rain_sounds_fabric": "雨落织物",
+        "sounds.coolrain.rain_sounds_foliage": "雨落叶片",
+        "sounds.coolrain.rain_sounds_glass": "雨落玻璃",
+        "sounds.coolrain.rain_sounds_water": "雨落水面"
+    }
+}

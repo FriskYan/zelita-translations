@@ -1,0 +1,9 @@
+{
+    "version": 1,
+    "mod_id": "searchables",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "options.search": "搜索"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "version": 1,
+    "mod_id": "betteradvancements",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "betteradvancements.remaining": "剩余 %d"
+    }
+}

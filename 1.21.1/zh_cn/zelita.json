@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "mod_id": "zelita",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "zelita.engine.name": "Zelita 翻译注入引擎",
+        "zelita.engine.description": "从 config/zelita/translation/data/ 读取翻译并注入游戏语言系统",
+        "zelita.button.read_templates": "读取模板",
+        "zelita.button.refresh": "刷新 Zelita",
+        "zelita.button.refresh.tooltip": "刷新 Zelita 模组翻译（重新加载资源）§c§l（建议改为重启游戏）"
+    }
+}

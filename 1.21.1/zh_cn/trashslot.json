@@ -1,0 +1,32 @@
+{
+    "version": 1,
+    "mod_id": "trashslot",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "trashslot.serverNotInstalled": "服务器未安装 TrashSlot。此模组将被禁用。",
+        "key.trashslot.toggle": "显示/隐藏 TrashSlot",
+        "key.trashslot.toggle_lock": "锁定/解锁 TrashSlot",
+        "key.trashslot.delete": "删除物品",
+        "key.trashslot.delete_all": "删除所有同类物品",
+        "key.categories.trashslot": "TrashSlot",
+        "trashslot.configuration.instantDeletion": "立即删除",
+        "trashslot.configuration.instantDeletion.tooltip": "使删除槽立即删除物品，类似于创造模式。",
+        "trashslot.configuration.enableDeleteKeysInCreative": "创造模式下启用删除按键",
+        "trashslot.configuration.enableDeleteKeysInCreative.tooltip": "若希望在创造模式下也能使用删除快捷键，请设为 true。注意：在创造模式下，无论 instantDeletion 设置如何，物品都将被永久删除！",
+        "trashslot.configuration.enableHints": "启用提示",
+        "trashslot.configuration.enableHints.tooltip": "当垃圾槽首次被关闭或可在受支持的界面上启用时，TrashSlot 会显示一条提示。设为 false 可禁用。",
+        "trashslot.configuration.allowDeletionWhileTrashSlotIsInvisible": "允许在 TrashSlot 隐藏时删除",
+        "trashslot.configuration.allowDeletionWhileTrashSlotIsInvisible.tooltip": "不推荐，但启用后即使垃圾槽被隐藏，你仍可使用快捷键删除物品。",
+        "trashslot.configuration.deletionDenyList": "删除禁止列表",
+        "trashslot.configuration.deletionDenyList.tooltip": "无法删除的物品列表，以 \"modid:name\" 格式逗号分隔。",
+        "trashslot.hint.toggleOn": "按 %s 在此界面启用垃圾槽！",
+        "trashslot.hint.toggledOff": "你已关闭垃圾槽！按 %s 重新启用。",
+        "trashslot.hint.deletedWhileHidden": "物品已丢弃！",
+        "trashslot.hint.deletionDenied": "物品无法丢弃！",
+        "trashslot.hint.locked": "垃圾槽已锁定。按 %s 解锁。",
+        "trashslot.hint.unlocked": "垃圾槽已解锁。按 %s 锁定。",
+        "tooltip.trashslot.destroy_item": "销毁物品",
+        "tooltip.trashslot.trash_item": "丢弃物品"
+    }
+}

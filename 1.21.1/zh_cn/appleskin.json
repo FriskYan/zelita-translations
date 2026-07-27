@@ -1,0 +1,30 @@
+{
+    "version": 1,
+    "mod_id": "appleskin",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "appleskin.configuration.client": "AppleSkin",
+        "appleskin.configuration.showFoodValuesInTooltip": "在提示框中显示食物数值",
+        "appleskin.configuration.showFoodValuesInTooltip.tooltip": "若为 true，按住 SHIFT 时会在食物提示框中显示其饥饿值和饱和度",
+        "appleskin.configuration.showFoodValuesInTooltipAlways": "始终在提示框中显示食物数值",
+        "appleskin.configuration.showFoodValuesInTooltipAlways.tooltip": "若为 true，会自动在食物提示框中显示其饥饿值和饱和度（无需按住 SHIFT）",
+        "appleskin.configuration.showFoodValuesHudOverlay": "显示手持食物可恢复的饥饿值",
+        "appleskin.configuration.showFoodValuesHudOverlay.tooltip": "若为 true，会显示当前手持食物可恢复的饥饿值（若 showSaturationHudOverlay 为 true，则同时显示饱和度）",
+        "appleskin.configuration.showFoodValuesHudOverlayWhenOffhand": "显示副手食物的覆盖层",
+        "appleskin.configuration.showFoodValuesHudOverlayWhenOffhand.tooltip": "若为 true，会为副手中的食物启用饥饿值/饱和度/生命值覆盖层",
+        "appleskin.configuration.showFoodHealthHudOverlay": "显示预估生命值覆盖层",
+        "appleskin.configuration.showFoodHealthHudOverlay.tooltip": "若为 true，会在生命值栏上显示食物可恢复的预估生命值",
+        "appleskin.configuration.showFoodExhaustionHudUnderlay": "显示消耗度底层",
+        "appleskin.configuration.showFoodExhaustionHudUnderlay.tooltip": "若为 true，会在饥饿值栏后方以进度条形式显示你的消耗度",
+        "appleskin.configuration.showSaturationHudOverlay": "显示饱和度覆盖层",
+        "appleskin.configuration.showSaturationHudOverlay.tooltip": "若为 true，会在饥饿值栏上显示当前饱和度等级",
+        "appleskin.configuration.showFoodStatsInDebugOverlay": "在调试屏幕中显示食物数值",
+        "appleskin.configuration.showFoodStatsInDebugOverlay.tooltip": "若为 true，会在调试屏幕中显示你的饥饿值、饱和度和消耗度等级",
+        "appleskin.configuration.showVanillaAnimationsOverlay": "使 HUD 图标动画与 Minecraft 一致",
+        "appleskin.configuration.showVanillaAnimationsOverlay.tooltip": "若为 true，生命值/饥饿值覆盖层会抖动以匹配 Minecraft 的图标动画",
+        "appleskin.configuration.maxHudOverlayFlashAlpha": "闪烁 HUD 图标的最大透明度",
+        "appleskin.configuration.maxHudOverlayFlashAlpha.tooltip": "闪烁图标在最可见时的 Alpha 值（1.0 = 完全不透明，0.0 = 完全透明）",
+        "fml.menu.mods.info.description.appleskin": "添加各种与食物相关的 HUD 改进"
+    }
+}

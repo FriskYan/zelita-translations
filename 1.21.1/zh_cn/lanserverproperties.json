@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "mod_id": "lanserverproperties",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "lanserverproperties.options.online_mode": "联机模式",
+        "lanserverproperties.options.online_mode.on": "联机模式：开启",
+        "lanserverproperties.options.online_mode.on.message": "启用联机模式后，仅允许使用有效的 Microsoft/Mojang 账户登录的玩家加入该局域网服务器。",
+        "lanserverproperties.options.online_mode.off.vanilla": "联机模式：关闭",
+        "lanserverproperties.options.online_mode.off.vanilla.message": "禁用联机模式后，任何人都可以加入该局域网服务器。",
+        "lanserverproperties.options.online_mode.off.fixed": "离线模式 + UUID 修复",
+        "lanserverproperties.options.online_mode.off.fixed.message": "此模式允许任何人加入局域网服务器，同时为使用 Microsoft/Mojang 账户登录的玩家保留其 UUID。如果你正从联机模式迁移且希望保留物品栏，请使用此模式。",
+        "lanserverproperties.options.preference_enabled": "自动加载偏好设置",
+        "lanserverproperties.options.preference_enabled.message": "若服务器未发布，则自动从已保存的偏好设置中加载配置。否则，此窗口将显示服务器的当前配置。",
+        "lanserverproperties.button.lan_server_options": "局域网服务器选项",
+        "lanserverproperties.button.preference_load": "加载偏好设置",
+        "lanserverproperties.button.preference_save": "保存偏好设置",
+        "lanserverproperties.gui.pvp_allowed": "允许 PvP",
+        "lanserverproperties.gui.port_listening": "监听于：",
+        "lanserverproperties.gui.port": "端口：",
+        "lanserverproperties.gui.max_player": "最大玩家数：",
+        "lanserverproperties.gui.always_offline": "始终离线的玩家",
+        "lanserverproperties.gui.always_offline.message": "以空格分隔的玩家名列表，这些玩家始终被视为离线状态。仅在'离线模式 + UUID 修复'模式下有效，可用于解决离线玩家与已注册在线玩家之间的用户名冲突。"
+    }
+}
