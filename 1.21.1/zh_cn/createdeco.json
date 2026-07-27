@@ -1,0 +1,24 @@
+{
+    "version": 1,
+    "mod_id": "createdeco",
+    "locale": "zh_cn",
+    "official_status": "none",
+    "entries": {
+        "itemGroup.createdeco.bricks_tab": "机械动力装饰：砖块",
+        "itemGroup.createdeco.props_tab": "机械动力装饰：道具",
+        "block.createdeco.andesite_bars": "安山岩栏杆",
+        "block.createdeco.andesite_bars_overlay": "安山岩栏杆（覆盖层）",
+        "block.createdeco.andesite_catwalk": "安山岩栈道",
+        "block.createdeco.andesite_catwalk_railing": "安山岩栈道栏杆",
+        "block.createdeco.andesite_catwalk_stairs": "安山岩栈道楼梯",
+        "block.createdeco.andesite_door": "安山岩门",
+        "block.createdeco.andesite_hull": "安山岩外壳",
+        "block.createdeco.andesite_mesh_fence": "安山岩网状栅栏",
+        "block.createdeco.andesite_sheet_metal": "安山岩金属板",
+        "block.createdeco.andesite_support": "安山岩支撑",
+        "block.createdeco.andesite_support_wedge": "安山岩支撑楔块",
+        "block.createdeco.andesite_trapdoor": "安山岩活板门",
+        "block.createdeco.andesite_window": "安山岩窗户",
+        "block.createdeco.andesite_window_pane": "安山岩窗户板"
+    }
+}
