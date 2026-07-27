@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-07-27T02:55:32Z",
+  "generated_at": "2026-07-27T04:44:30Z",
   "versions": [
     "1.21.1"
   ],
@@ -21,9 +21,9 @@
       "mc_version": "1.21.1",
       "mod_id": "createdeco",
       "locale": "zh_cn",
-      "sha256": "0a07b06fef266738b93e9c07c2770cd49c1854fd1e7f8011b1b933984f8cc687",
-      "size": 1242,
-      "entries_count": 16,
+      "sha256": "f5e5391a1a3ea46df7bb2400c40119212c84629b11441409c77932652b6b320e",
+      "size": 28191,
+      "entries_count": 411,
       "coverage": 1.0,
       "updated_at": "2026-07-27"
     }
